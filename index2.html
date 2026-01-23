@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Live Weather App</title>
+    <link rel="stylesheet" href="style2.css">
+</head>
+<body>
+
+<div class="weather-container">
+    <h1>🌦 Live Weather</h1>
+
+    <input type="text" id="city" placeholder="Enter city name">
+    <button onclick="getWeather()">Get Weather</button>
+    <button onclick="getLocationWeather()">📍 Current Location</button>
+
+    <br><br>
+    <button onclick="toggleTheme()">🌙 Dark / ☀ Light</button>
+
+    <div class="weather-result" id="weatherResult"></div>
+</div>
+
+<script src="script2.js"></script>
+</body>
+</html>
